@@ -120,7 +120,7 @@ public class Calculator implements ActionListener {
 
         buttonPoint = new JButton(".");
         buttonPoint.setBounds(30,430,65,65);
-        buttonPoint.setBackground(Color.BLACK);
+        buttonPoint.setBackground(Color.LIGHT_GRAY);
         buttonPoint.setFont(new Font("Arial",Font.PLAIN,20));
         buttonPoint.addActionListener(this);
         outerFrame.add(buttonPoint);
